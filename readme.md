@@ -25,9 +25,3 @@ I'm a developer passionate about building software, exploring technology, and so
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=yusuftk0&show_icons=true&theme=tokyonight&hide_border=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=yusuftk0&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-## Contribution Activity
-
-![GitHub Activity](https://github-readme-activity-graph.vercel.app/graph?username=yusuftk0&theme=tokyo-night&hide_border=true)
